@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#081410" />
+  <meta name="description" content="About Ali Abbas - education, background, and skills." />
+  <title>Ali Abbas | About</title>
+  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwOKw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Portfolio - Ali Abbas</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-intro">
+    <div class="container">
+      <h1>About Me</h1>
+      <p>Software engineering student focused on real-world product development.</p>
+    </div>
+  </header>
+
+  <section class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="assets/ali-profile.png" alt="Portrait of Ali Abbas" decoding="async" />
+        </div>
+        <div class="about-text">
+          <p>
+            I am <strong>Ali Abbas</strong> from <strong>Dearborn Heights, MI</strong>,
+            currently pursuing an Associate of Science in Software Engineering at Henry
+            Ford College, expected in December 2026.
+          </p>
+          <p>
+            My experience includes leading team execution as Product Owner and building
+            full-stack features across frontend, backend, and mobile. I enjoy creating
+            software that is practical, easy to use, and reliable under real deadlines.
+          </p>
+          <a href="assets/resume.pdf" class="btn btn-primary" target="_blank" rel="noopener">
+            <i class="fas fa-file-lines"></i> Open Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section education">
+    <div class="container">
+      <h2 class="section-title">Education Timeline</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-head">
+            <img src="assets/logo-hfc.png" alt="Henry Ford College logo" loading="lazy" decoding="async" />
+            <h3>Henry Ford College</h3>
+          </div>
+          <p>Associate of Science in Software Engineering</p>
+          <p>Expected December 2026</p>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-head">
+            <img src="assets/logo-dhs.png" alt="Dearborn High School logo" loading="lazy" decoding="async" />
+            <h3>Dearborn High School</h3>
+          </div>
+          <p>High School Diploma</p>
+          <p>Graduated June 2023</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section certifications">
+    <div class="container">
+      <h2 class="section-title">Certifications</h2>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <img src="assets/cert-js.png" alt="JavaScript certificate from Codecademy" loading="lazy" decoding="async" />
+          <div class="cert-meta">
+            <img src="assets/logo-codecademy.png" alt="Codecademy logo" loading="lazy" decoding="async" />
+            <p>Learn JavaScript Course</p>
+          </div>
+        </article>
+        <article class="cert-card">
+          <img src="assets/cert-sql.png" alt="SQL certificate from Codecademy" loading="lazy" decoding="async" />
+          <div class="cert-meta">
+            <img src="assets/logo-codecademy.png" alt="Codecademy logo" loading="lazy" decoding="async" />
+            <p>Learn SQL Course</p>
+          </div>
+        </article>
+        <article class="cert-card">
+          <img src="assets/cert-html.png" alt="HTML5 certificate from University of Michigan" loading="lazy" decoding="async" />
+          <div class="cert-meta">
+            <img src="assets/logo-uofm.png" alt="University of Michigan logo" loading="lazy" decoding="async" />
+            <p>HTML Certification (Coursera)</p>
+          </div>
+        </article>
+        <article class="cert-card">
+          <img src="assets/cert-pm.png" alt="Google foundations of project management certificate" loading="lazy" decoding="async" />
+          <div class="cert-meta">
+            <img src="assets/logo-google.png" alt="Google logo" loading="lazy" decoding="async" />
+            <p>Foundations of Project Management</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Designed and built by <strong>Ali Abbas</strong> - <span id="footer-year"></span></p>
+  </footer>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
