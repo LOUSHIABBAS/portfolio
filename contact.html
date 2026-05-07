@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#081410" />
+  <meta name="description" content="Contact Ali Abbas for internships and software opportunities." />
+  <title>Ali Abbas | Contact</title>
+  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwOKw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Portfolio - Ali Abbas</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-intro">
+    <div class="container">
+      <h1>Get In Touch</h1>
+      <p>I am open to internships and full-time software engineering opportunities.</p>
+    </div>
+  </header>
+
+  <section class="section contact-page-section">
+    <div class="container">
+      <div class="contact-center">
+        <div class="contact-grid">
+          <div class="contact-links">
+            <a
+              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=loushi.abbas@gmail.com&amp;su=Portfolio%20Inquiry"
+              target="_blank"
+              rel="noopener"
+              class="contact-item"
+            >
+              <img class="contact-icon" src="assets/gmail.png" alt="Gmail icon" />
+              <span>loushi.abbas@gmail.com</span>
+            </a>
+            <a href="https://github.com/LOUSHIABBAS" target="_blank" rel="noopener" class="contact-item">
+              <img class="contact-icon" src="assets/github.png" alt="GitHub icon" />
+              <span>github.com/LOUSHIABBAS</span>
+            </a>
+            <a href="https://linkedin.com/in/ali-abbas05/" target="_blank" rel="noopener" class="contact-item">
+              <img class="contact-icon" src="assets/linkedin.png" alt="LinkedIn icon" />
+              <span>linkedin.com/in/ali-abbas05</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" action="https://formspree.io/f/mdabllaq" method="POST">
+          <input type="hidden" name="_subject" value="New portfolio contact message" />
+          <label class="form-label" for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label class="form-label" for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label class="form-label" for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="btn btn-outline" type="submit">Send With Formspree</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Designed and built by <strong>Ali Abbas</strong> - <span id="footer-year"></span></p>
+  </footer>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
