@@ -1,41 +1,47 @@
 # Portfolio
 
-A personal portfolio site built with plain HTML, CSS, and JavaScript —
-ready to be hosted on **GitHub Pages** with zero build steps.
+A multi-page personal portfolio for Ali Abbas, built with plain HTML, CSS, and JavaScript.
+It is ready for **GitHub Pages** with zero build steps.
 
 ## Structure
 
 ```
 portfolio/
-├── index.html      ← Main page (Hero, About, Skills, Projects, Contact)
-├── styles.css      ← All styles (CSS custom properties for easy theming)
-├── script.js       ← Navbar scroll effect, mobile menu, form validation
+├── index.html      ← Home page
+├── about.html      ← About, skills, education, certifications
+├── experience.html ← Work experience and role impact
+├── projects.html   ← Project showcase + case studies + metrics
+├── contact.html    ← Contact links, Gmail CTA, fallback form
+├── 404.html        ← Not found page for GitHub Pages
+├── styles.css      ← Shared styles (dark green responsive theme)
+├── script.js       ← Navbar behavior, page transitions, footer year
+├── robots.txt      ← Crawl configuration
+├── sitemap.xml     ← Search engine page map
 └── assets/
-    ├── profile.jpg     ← Your headshot (replace placeholder)
-    ├── resume.pdf      ← Your resume (replace placeholder)
-    ├── project1.jpg    ← Project screenshot
-    └── project2.jpg    ← Project screenshot
+    ├── resume.pdf         ← Resume used by "View Resume" button
+    ├── ali-profile.png    ← Profile image
+    ├── yumie-logo.png     ← Yumie project logo
+    ├── axiom-logo.png     ← Axiom project logo
+    ├── cert-*.png         ← Certification images
+    └── README.txt         ← Optional asset guidance
 ```
 
 ## Getting Started
 
-1. **Fork / clone** this repository.
-2. Open `index.html` and replace every `[Your Name]`, `[Your Title]`,
-   `[Your City, Country]`, and other placeholder values with your real content.
-3. Drop your photos and resume into the `assets/` folder.
-4. Adjust the color palette in `styles.css` under `:root { }` to match your brand.
-5. Wire up the contact form to a service such as
-   [Formspree](https://formspree.io), [EmailJS](https://www.emailjs.com/),
-   or [Netlify Forms](https://www.netlify.com/products/forms/).
-6. Push to GitHub and enable **GitHub Pages** (Settings → Pages → Branch: `main`).
+1. Clone the repository.
+2. Open `index.html` in a browser for local preview.
+3. Replace text content, links, and metrics as needed across the HTML pages.
+4. Update theme values in `styles.css` under `:root`.
+5. Commit and push your branch.
+6. Merge to `main` and enable **GitHub Pages**:
+   - GitHub repo `Settings` -> `Pages`
+   - `Source`: `Deploy from a branch`
+   - `Branch`: `main` and `/ (root)`
 
-## Customisation Tips
+## Notes
 
-| What                | Where                           |
-|---------------------|---------------------------------|
-| Colour scheme       | `styles.css` `:root` block       |
-| Nav links & sections| `index.html`                    |
-| Skills list         | `index.html` `#skills` section  |
-| Projects            | `index.html` `#projects` section|
-| Social links        | `index.html` `#contact` section |
-| Footer text         | `index.html` `<footer>`         |
+- Contact includes both Gmail compose and a fallback message form that opens a mail draft.
+- Resume link points to `assets/resume.pdf`.
+- Certification cards and project logos are image-based and can be swapped from `assets/`.
+- Images are optimized for static delivery and non-critical images use lazy loading.
+- All paths are relative, so this works with standard GitHub Pages branch deploy.
