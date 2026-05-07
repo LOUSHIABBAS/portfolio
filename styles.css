@@ -1,11 +1,4 @@
-/* ==========================================================
-   Portfolio — styles.css
-   Replace the [placeholder] values with your own content.
-   ========================================================== */
-
-/* ---------- CSS Custom Properties (design tokens) ---------- */
 :root {
-  /* Colors — update these to match your personal brand */
   --color-bg:          #081410;
   --color-bg-alt:      #0f2019;
   --color-surface:     #153127;
@@ -15,7 +8,6 @@
   --color-text-muted:  #b8d1c5;
   --color-border:      #245343;
 
-  /* Typography */
   --font-sans:  'Segoe UI', system-ui, -apple-system, sans-serif;
   --font-mono:  'Courier New', monospace;
   --fs-sm:      0.875rem;
@@ -27,7 +19,6 @@
   --fs-4xl:     2.25rem;
   --fs-5xl:     3rem;
 
-  /* Spacing */
   --space-1:  0.25rem;
   --space-2:  0.5rem;
   --space-3:  0.75rem;
@@ -38,7 +29,6 @@
   --space-16: 4rem;
   --space-24: 6rem;
 
-  /* Misc */
   --radius:        0.5rem;
   --radius-lg:     1rem;
   --shadow:        0 12px 30px rgba(0, 0, 0, 0.3);
@@ -46,7 +36,6 @@
   --navbar-height: 64px;
 }
 
-/* ---------- Reset & Base ---------- */
 *,
 *::before,
 *::after {
@@ -71,7 +60,6 @@ body {
   flex-direction: column;
 }
 
-/* ---------- Page transitions ---------- */
 body.page-transition {
   opacity: 0;
   transform: translateY(10px);
@@ -108,7 +96,6 @@ ul {
   list-style: none;
 }
 
-/* ---------- Utility ---------- */
 .container {
   max-width: 1100px;
   margin: 0 auto;
@@ -137,7 +124,6 @@ ul {
   margin: var(--space-3) auto 0;
 }
 
-/* ---------- Buttons ---------- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -179,7 +165,6 @@ ul {
   color: #032118;
 }
 
-/* ---------- Navbar ---------- */
 .navbar {
   position: fixed;
   top: 0;
@@ -245,12 +230,12 @@ ul {
   border: 1px solid var(--color-border);
   border-radius: 10px;
   color: var(--color-text);
-  font-size: 1.1rem;
   cursor: pointer;
   width: 44px;
   height: 44px;
   align-items: center;
   justify-content: center;
+  position: relative;
 }
 
 .nav-toggle.is-open {
@@ -258,7 +243,49 @@ ul {
   border-color: var(--color-primary);
 }
 
-/* ---------- Hero ---------- */
+.nav-toggle-icon {
+  width: 18px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 999px;
+  position: relative;
+  transition: background-color 180ms ease;
+}
+
+.nav-toggle-icon::before,
+.nav-toggle-icon::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 18px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 999px;
+  transition: transform 180ms ease, top 180ms ease;
+}
+
+.nav-toggle-icon::before {
+  top: -6px;
+}
+
+.nav-toggle-icon::after {
+  top: 6px;
+}
+
+.nav-toggle.is-open .nav-toggle-icon {
+  background: transparent;
+}
+
+.nav-toggle.is-open .nav-toggle-icon::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.nav-toggle.is-open .nav-toggle-icon::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
 .hero {
   min-height: 72vh;
   min-height: 72svh;
@@ -318,7 +345,6 @@ ul {
   flex-wrap: wrap;
 }
 
-/* ---------- About ---------- */
 .about {
   background: var(--color-bg-alt);
 }
@@ -364,7 +390,6 @@ ul {
   color: var(--color-text);
 }
 
-/* ---------- Skills ---------- */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -411,7 +436,6 @@ ul {
   text-align: center;
 }
 
-/* ---------- Projects ---------- */
 .projects {
   background: var(--color-bg-alt);
 }
@@ -582,7 +606,6 @@ ul {
   font-weight: 600;
 }
 
-/* ---------- Contact ---------- */
 .contact-intro {
   text-align: center;
   color: var(--color-text-muted);
@@ -696,7 +719,6 @@ ul {
   font-size: var(--fs-sm);
 }
 
-/* ---------- Footer ---------- */
 .footer {
   background: var(--color-surface);
   border-top: 1px solid var(--color-border);
@@ -877,7 +899,6 @@ ul {
   padding-top: var(--space-12);
 }
 
-/* ---------- Motion ---------- */
 .reveal {
   opacity: 0;
   transform: translateY(16px);
@@ -902,11 +923,7 @@ ul {
   box-shadow: var(--shadow);
 }
 
-/* ==========================================================
-   Responsive — Mobile
-   ========================================================== */
 @media (max-width: 768px) {
-  /* Navbar */
   .nav-toggle {
     display: inline-flex;
   }
@@ -926,6 +943,7 @@ ul {
     border-bottom: 1px solid var(--color-border);
     opacity: 0;
     transform: translateY(-8px);
+    visibility: hidden;
     pointer-events: none;
     transition: opacity 180ms ease, transform 180ms ease;
   }
@@ -933,6 +951,7 @@ ul {
   .nav-links.open {
     opacity: 1;
     transform: translateY(0);
+    visibility: visible;
     pointer-events: auto;
   }
 
@@ -946,7 +965,6 @@ ul {
     font-size: 1rem;
   }
 
-  /* About */
   .about-grid {
     grid-template-columns: 1fr;
   }
