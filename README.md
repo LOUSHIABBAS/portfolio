@@ -11,7 +11,7 @@ portfolio/
 ├── about.html      ← About, skills, education, certifications
 ├── experience.html ← Work experience and role impact
 ├── projects.html   ← Project showcase + case studies + metrics
-├── contact.html    ← Contact links, Gmail CTA, fallback form
+├── contact.html    ← Contact links, Gmail compose, and Formspree form
 ├── 404.html        ← Not found page for GitHub Pages
 ├── styles.css      ← Shared styles (dark green responsive theme)
 ├── script.js       ← Navbar behavior, page transitions, footer year
@@ -40,7 +40,7 @@ portfolio/
 
 ## Notes
 
-- Contact includes both Gmail compose and a fallback message form that opens a mail draft.
+- Contact includes a Gmail compose link and a Formspree form submit flow.
 - Resume link points to `assets/resume.pdf`.
 - Certification cards and project logos are image-based and can be swapped from `assets/`.
 - Images are optimized for static delivery and non-critical images use lazy loading.

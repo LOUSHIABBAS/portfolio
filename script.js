@@ -1,10 +1,5 @@
-/* ==========================================================
-   Portfolio — script.js
-   ========================================================== */
-
 'use strict';
 
-// ---------- Navbar: add .scrolled class on scroll ----------
 (function initNavbar() {
   const navbar = document.getElementById('navbar');
   if (!navbar) return;
@@ -18,37 +13,46 @@
   }
 
   window.addEventListener('scroll', updateNavbar, { passive: true });
-  updateNavbar(); // run on page load
+  updateNavbar();
 })();
 
 
-// ---------- Mobile nav toggle ----------
 (function initMobileNav() {
   const toggle = document.getElementById('nav-toggle');
   const links  = document.getElementById('nav-links');
-  const icon = toggle ? toggle.querySelector('i') : null;
   if (!toggle || !links) return;
+
+  function syncMobileNavA11y(isOpen) {
+    const isMobile = window.innerWidth <= 768;
+    if (!isMobile) {
+      links.removeAttribute('aria-hidden');
+      links.removeAttribute('inert');
+      return;
+    }
+
+    if (isOpen) {
+      links.setAttribute('aria-hidden', 'false');
+      links.removeAttribute('inert');
+    } else {
+      links.setAttribute('aria-hidden', 'true');
+      links.setAttribute('inert', '');
+    }
+  }
 
   function closeMenu() {
     links.classList.remove('open');
     toggle.classList.remove('is-open');
     toggle.setAttribute('aria-expanded', 'false');
-    if (icon) {
-      icon.classList.remove('fa-xmark');
-      icon.classList.add('fa-bars');
-    }
     document.body.classList.remove('nav-open');
+    syncMobileNavA11y(false);
   }
 
   function openMenu() {
     links.classList.add('open');
     toggle.classList.add('is-open');
     toggle.setAttribute('aria-expanded', 'true');
-    if (icon) {
-      icon.classList.remove('fa-bars');
-      icon.classList.add('fa-xmark');
-    }
     document.body.classList.add('nav-open');
+    syncMobileNavA11y(true);
   }
 
   toggle.addEventListener('click', function () {
@@ -60,21 +64,18 @@
     }
   });
 
-  // Close menu when a link is clicked
   links.querySelectorAll('a').forEach(function (link) {
     link.addEventListener('click', function () {
       closeMenu();
     });
   });
 
-  // Close menu when clicking outside
   document.addEventListener('click', function (event) {
     if (!links.classList.contains('open')) return;
     if (toggle.contains(event.target) || links.contains(event.target)) return;
     closeMenu();
   });
 
-  // Close menu with Escape key
   document.addEventListener('keydown', function (event) {
     if (event.key === 'Escape' && links.classList.contains('open')) {
       closeMenu();
@@ -82,16 +83,19 @@
     }
   });
 
-  // Ensure desktop resize resets nav state
   window.addEventListener('resize', function () {
     if (window.innerWidth > 768) {
       closeMenu();
+      return;
     }
+
+    syncMobileNavA11y(links.classList.contains('open'));
   });
+
+  syncMobileNavA11y(false);
 })();
 
 
-// ---------- Footer: auto-update year ----------
 (function initFooterYear() {
   const yearEl = document.getElementById('footer-year');
   if (yearEl) {
@@ -100,7 +104,6 @@
 })();
 
 
-// ---------- Scroll reveal animations ----------
 (function initRevealAnimations() {
   const targets = document.querySelectorAll('.section, .page-intro, .highlight-card, .project-card, .skill-category, .contact-item, .experience-card, .timeline-item, .cert-card, .detail-card');
   if (!targets.length) return;
@@ -125,7 +128,6 @@
 })();
 
 
-// ---------- Page transitions ----------
 (function initPageTransitions() {
   const body = document.body;
   if (!body) return;
@@ -167,7 +169,6 @@
 })();
 
 
-// ---------- Reset contact form on back navigation ----------
 (function resetContactFormOnReturn() {
   const form = document.querySelector('.contact-form');
   if (!form) return;
@@ -176,7 +177,6 @@
     form.reset();
   }
 
-  // BFCache restore (common when navigating back from Formspree)
   window.addEventListener('pageshow', function (event) {
     if (event.persisted) {
       clearForm();
