@@ -2,83 +2,387 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#081410" />
-  <meta name="description" content="Portfolio of Ali Abbas - software engineering student and full-stack developer based in Dearborn Heights, MI." />
-  <title>Ali Abbas | Home</title>
-  <link rel="stylesheet" href="styles.css?v=4" />
-  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-  <link rel="preload" as="image" href="assets/ali-profile.png" />
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwOKw=="
-    crossorigin="anonymous"
-    referrerpolicy="no-referrer"
-  />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ali Abbas | Software, games and short videos</title>
+  <meta name="description" content="Ali Abbas is a software engineering student in Michigan. He built and released the Yumie app on his own, and directs AI agents to ship games, Windows tools and short videos." />
+  <meta name="theme-color" content="#eef2ec" />
+  <link rel="canonical" href="https://loushiabbas.github.io/portfolio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ali Abbas | Software, games and short videos" />
+  <meta property="og:description" content="A phone app built alone, and games, Windows tools and short videos made by directing AI agents." />
+  <meta property="og:url" content="https://loushiabbas.github.io/portfolio/" />
+  <meta property="og:image" content="https://loushiabbas.github.io/portfolio/assets/work/lullaby-title.webp" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="nav-logo">Portfolio - Ali Abbas</a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
-        <span class="nav-toggle-icon" aria-hidden="true"></span>
-      </button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="experience.html">Experience</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="hero page-hero">
-    <div class="hero-content">
-      <img class="hero-avatar" src="assets/ali-profile.png" alt="Ali Abbas profile photo" decoding="async" fetchpriority="high" />
-      <p class="hero-greeting">Hello, I am</p>
-      <h1 class="hero-name">Ali Abbas</h1>
-      <p class="hero-title">Software Engineering Student and Full-Stack Developer</p>
-      <p class="hero-description">
-        I build practical software across web and mobile with clean UI, reliable APIs,
-        and strong team collaboration.
-      </p>
-      <div class="hero-cta">
-        <a href="projects.html" class="btn btn-primary">View Projects</a>
-        <a href="assets/resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">View Resume</a>
-      </div>
-    </div>
+  <header class="notch" id="notch">
+    <nav class="notch-bar" aria-label="Main">
+      <a class="notch-name" href="#top">
+        <span class="pip" aria-hidden="true"><i></i><i></i></span>
+        Ali Abbas
+      </a>
+      <button class="notch-toggle" id="notch-toggle" type="button" aria-expanded="false" aria-controls="notch-links">Menu</button>
+      <ul class="notch-links" id="notch-links">
+        <li><a href="#work">Software</a></li>
+        <li><a href="#video">Videos</a></li>
+        <li><a href="#next">In progress</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">Quick Highlights</h2>
-      <div class="highlights-grid">
-        <article class="highlight-card">
-          <h3>Product Ownership</h3>
-          <p>Led an 18-person software team through planning, sprint priorities, and multi-track delivery.</p>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <h1>I make things you can open today.</h1>
+        <p class="lede">
+          I'm a software engineering student in Michigan. I built and released a phone app on my own and
+          led an 18-person team. Now I direct AI agents to ship games, Windows tools and short videos,
+          and I say plainly which work is which.
+        </p>
+        <div class="doors">
+          <a class="door door-solid" href="#work">Hiring? See the software</a>
+          <a class="door" href="#video">See the short videos</a>
+        </div>
+      </div>
+
+      <div class="shelf" aria-label="A sample of the work on this page">
+        <div class="shelf-row">
+          <ul class="shelf-items">
+            <li style="--h:18"><a href="#games"><img src="assets/work/lullaby-title.webp" width="1280" height="800" alt="Last Train Lullaby, a game: a toy train circles a village at dusk" fetchpriority="high" /></a></li>
+            <li style="--h:24"><a href="#video"><img src="assets/video/EDGq1rhESbA.webp" width="360" height="640" alt="Short video: an orange cartoon cat talking" /></a></li>
+            <li style="--h:15.5"><a href="#games"><img src="assets/work/chatfall-title.webp" width="1280" height="800" alt="Chatfall, a game with a title made of chunky coloured letters" /></a></li>
+            <li style="--h:21"><a href="#video"><img src="assets/video/UeFgtWquCfY.webp" width="360" height="640" alt="Short video: a cutaway of a gas pump nozzle" /></a></li>
+            <li style="--h:8.5"><a href="#notchkin"><img src="assets/work/notchkin-poster.webp" width="760" height="386" alt="Notchkin, a Windows utility: a black notch open at the top of a screen" /></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Software</h2>
+          <p>
+            Each project says how it was made. <span class="made made-hand">Built by hand</span> means I wrote it.
+            <span class="made made-ai">Directed AI agents</span> means I set the features and the standard,
+            the agents wrote the code, and I tested and approved every release.
+          </p>
+        </header>
+
+        <article class="piece" id="yumie">
+          <a class="plate plate-yumie" href="https://yumie.me/" target="_blank" rel="noopener" aria-label="Open the Yumie website">
+            <img src="assets/yumie-logo.png" width="250" height="250" alt="Yumie logo: a smiling round sprout" loading="lazy" />
+          </a>
+          <div class="piece-text">
+            <p class="made made-hand">Built by hand</p>
+            <h3>Yumie</h3>
+            <p class="piece-what">An AI calorie tracker for iPhone and Android</p>
+            <p>
+              I designed, built and released Yumie as the only developer, while working as a software
+              engineer at MAIven X. One Flutter codebase runs on both phones, with Firebase behind it
+              and an interface designed for accessibility.
+            </p>
+            <p class="stack">Flutter, Dart, Firebase</p>
+            <p class="links"><a href="https://yumie.me/" target="_blank" rel="noopener">Visit yumie.me</a></p>
+          </div>
         </article>
-        <article class="highlight-card">
-          <h3>Full-Stack Delivery</h3>
-          <p>Contributed across frontend, backend, API integration, admin tooling, and mobile development.</p>
+
+        <article class="piece" id="axiom">
+          <a class="plate plate-axiom" href="https://axiom.cis294.hfcc.edu/" target="_blank" rel="noopener" aria-label="Open the Axiom Fluid Technologies site">
+            <img src="assets/work/axiom.webp" width="1280" height="800" alt="The Axiom Fluid Technologies website, a catalog of industrial spray nozzles" loading="lazy" />
+          </a>
+          <div class="piece-text">
+            <p class="made made-hand">Built by hand, with a team</p>
+            <h3>Axiom Fluid Technologies</h3>
+            <p class="piece-what">A website, API, admin dashboard and mobile app for a simulated client</p>
+            <p>
+              I was Product Owner for an 18-person class team at Henry Ford College. I set sprint
+              priorities, kept four teams working toward one release, and managed the merges between
+              them. I also wrote code across the front end, back end, dashboard and Flutter app.
+            </p>
+            <p class="stack">HTML, CSS, JavaScript, PHP, SQL, Docker, Flutter, GitLab</p>
+            <p class="links"><a href="https://axiom.cis294.hfcc.edu/" target="_blank" rel="noopener">Visit the Axiom site</a></p>
+          </div>
         </article>
-        <article class="highlight-card">
-          <h3>Testing Mindset</h3>
-          <p>Hands-on background in test planning, debugging, and validating software behavior under real constraints.</p>
+
+        <article class="piece" id="notchkin">
+          <div class="plate plate-notchkin">
+            <video id="notchkin-video" width="760" height="386" poster="assets/work/notchkin-poster.webp" muted loop playsinline preload="none"
+              aria-label="Notchkin demo: the notch opens into an app window, is resized by a corner, and changes colour in settings">
+              <source src="assets/work/notchkin.webm" type="video/webm" />
+              <source src="assets/work/notchkin.mp4" type="video/mp4" />
+            </video>
+            <button class="play" type="button" data-video="notchkin-video" aria-pressed="false">Play demo</button>
+          </div>
+          <div class="piece-text">
+            <p class="made made-ai">Directed AI agents</p>
+            <h3>Notchkin</h3>
+            <p class="piece-what">An animated notch for Windows that holds a real app</p>
+            <p>
+              A small pill sits at the top of the screen. Click it and your actual app window unfolds
+              out of it, with your account and history intact. It has custom shortcuts, works across
+              several monitors and makes no network requests. The menu at the top of this page is a nod to it.
+            </p>
+            <p class="stack">AutoHotkey v2, built with Claude Code, MIT licence</p>
+            <p class="links"><a href="https://github.com/LOUSHIABBAS/notchkin" target="_blank" rel="noopener">See Notchkin on GitHub</a></p>
+          </div>
+        </article>
+
+        <article class="piece piece-games" id="games">
+          <div class="piece-text">
+            <p class="made made-ai">Directed AI agents</p>
+            <h3>Two browser games</h3>
+            <p>
+              AI agents designed, built and playtested both games. I set the quality bar, approved
+              each release and published them. Both are free and run on a phone or a computer.
+            </p>
+          </div>
+          <div class="games">
+            <figure>
+              <a class="plate plate-lullaby" href="https://last-train-lullaby.netlify.app/" target="_blank" rel="noopener" aria-label="Play Last Train Lullaby">
+                <img src="assets/work/lullaby-play.webp" width="1280" height="800" alt="Last Train Lullaby in play: a train on a looping track passes coloured lanterns, with a tune to match along the bottom" loading="lazy" />
+              </a>
+              <figcaption>
+                <strong>Last Train Lullaby.</strong> The train rings a note at every lantern it passes.
+                Switch the tracks so it plays the right tune.
+                <a href="https://last-train-lullaby.netlify.app/" target="_blank" rel="noopener">Play Last Train Lullaby</a>
+              </figcaption>
+            </figure>
+            <figure>
+              <a class="plate plate-chatfall" href="https://last-train-lullaby.netlify.app/chatfall/" target="_blank" rel="noopener" aria-label="Play Chatfall">
+                <img src="assets/work/chatfall-title.webp" width="1280" height="800" alt="Chatfall title screen: chunky red, blue, green and orange letters and a small character carrying a letter" loading="lazy" />
+              </a>
+              <figcaption>
+                <strong>Chatfall.</strong> Write the message you never sent. Every word falls as solid
+                letters, and you climb them to reach Send.
+                <a href="https://last-train-lullaby.netlify.app/chatfall/" target="_blank" rel="noopener">Play Chatfall</a>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="piece" id="dashboard">
+          <a class="plate plate-rehab" href="https://github.com/LOUSHIABBAS/rehab-census-risk-dashboard" target="_blank" rel="noopener" aria-label="See the dashboard on GitHub">
+            <img src="assets/work/rehab-dashboard.webp" width="1280" height="936" alt="Dashboard with an AI-written daily briefing above occupancy figures for three treatment facilities" loading="lazy" />
+          </a>
+          <div class="piece-text">
+            <p class="made made-ai">Directed AI agents</p>
+            <h3>Rehab Census and Risk Dashboard</h3>
+            <p class="piece-what">An operations dashboard for addiction treatment facilities</p>
+            <p>
+              It turns census and risk data into a morning briefing for facility leaders and drafts
+              insurance review notes for case managers. All of the data is synthetic, and the code
+              only ever sends de-identified fields to the AI model.
+            </p>
+            <p class="stack">Next.js, TypeScript, Azure SQL, AWS Bedrock, built with Claude Code</p>
+            <p class="links"><a href="https://github.com/LOUSHIABBAS/rehab-census-risk-dashboard" target="_blank" rel="noopener">See the dashboard on GitHub</a></p>
+          </div>
         </article>
       </div>
-      <div class="quick-links">
-        <a class="btn btn-primary" href="about.html">Learn More About Me</a>
-        <a class="btn btn-outline" href="contact.html">Get In Touch</a>
+    </section>
+
+    <section class="section section-video" id="video">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Short videos</h2>
+          <p>
+            I run three YouTube Shorts channels. AI tools and agents make every video, and I direct them:
+            I choose the idea and the look, and nothing is published until it meets my standard.
+            Between December 23 and 31, 2026 the three channels published 34 videos and were watched
+            more than 27,000 times.
+          </p>
+        </header>
+
+        <div class="channels">
+          <section class="channel">
+            <h3>What If Yikes</h3>
+            <p>Animated answers to odd questions</p>
+            <ul class="reel">
+              <li><a href="https://www.youtube.com/shorts/EDGq1rhESbA" target="_blank" rel="noopener"><img src="assets/video/EDGq1rhESbA.webp" width="360" height="640" loading="lazy" alt="Watch: What if your cat could talk for just one day?" /></a></li>
+              <li><a href="https://www.youtube.com/shorts/ywxJ6oZoBbo" target="_blank" rel="noopener"><img src="assets/video/ywxJ6oZoBbo.webp" width="360" height="640" loading="lazy" alt="Watch: What if every car on Earth became an ice cream truck?" /></a></li>
+              <li><a href="https://www.youtube.com/shorts/-01TbEADSGU" target="_blank" rel="noopener"><img src="assets/video/-01TbEADSGU.webp" width="360" height="640" loading="lazy" alt="Watch: What if everything cost one cent?" /></a></li>
+              <li><a href="https://www.youtube.com/shorts/jmMHdFa4PJY" target="_blank" rel="noopener"><img src="assets/video/jmMHdFa4PJY.webp" width="360" height="640" loading="lazy" alt="Watch: What if you were as strong as everyone on Earth combined?" /></a></li>
+            </ul>
+            <a class="channel-link" href="https://www.youtube.com/@whatifyikesyt" target="_blank" rel="noopener">Open What If Yikes on YouTube</a>
+          </section>
+
+          <section class="channel">
+            <h3>Nosy Gears</h3>
+            <p>How everyday things work, shown from the inside</p>
+            <ul class="reel">
+              <li><a href="https://www.youtube.com/shorts/UeFgtWquCfY" target="_blank" rel="noopener"><img src="assets/video/UeFgtWquCfY.webp" width="360" height="640" loading="lazy" alt="Watch: How does a gas pump know your tank is full?" /></a></li>
+              <li><a href="https://www.youtube.com/shorts/IYXg5Xr3cKg" target="_blank" rel="noopener"><img src="assets/video/IYXg5Xr3cKg.webp" width="360" height="640" loading="lazy" alt="Watch: Why is the hook on a tape measure loose?" /></a></li>
+              <li><a href="https://www.youtube.com/shorts/xLm3IYDYUxM" target="_blank" rel="noopener"><img src="assets/video/xLm3IYDYUxM.webp" width="360" height="640" loading="lazy" alt="Watch: Why does your seat belt lock when you yank it?" /></a></li>
+              <li><a href="https://www.youtube.com/shorts/i3Dr4KJYZEk" target="_blank" rel="noopener"><img src="assets/video/i3Dr4KJYZEk.webp" width="360" height="640" loading="lazy" alt="Watch: Why does a doorbell go ding-dong?" /></a></li>
+            </ul>
+            <a class="channel-link" href="https://www.youtube.com/@nosygears" target="_blank" rel="noopener">Open Nosy Gears on YouTube</a>
+          </section>
+
+          <section class="channel">
+            <h3>Scrape Pop Repeat</h3>
+            <p>Satisfying scraping and popping, with sound</p>
+            <ul class="reel">
+              <li><a href="https://www.youtube.com/shorts/D36DmQMt0oc" target="_blank" rel="noopener"><img src="assets/video/D36DmQMt0oc.webp" width="360" height="640" loading="lazy" alt="Watch: How many metal bars pop loose?" /></a></li>
+              <li><a href="https://www.youtube.com/shorts/nr9flTxf7R0" target="_blank" rel="noopener"><img src="assets/video/nr9flTxf7R0.webp" width="360" height="640" loading="lazy" alt="Watch: Dots, gems or rings: which pops best?" /></a></li>
+              <li><a href="https://www.youtube.com/shorts/c81x6VdSwqE" target="_blank" rel="noopener"><img src="assets/video/c81x6VdSwqE.webp" width="360" height="640" loading="lazy" alt="Watch: Vacuuming a whole road of stardust" /></a></li>
+              <li><a href="https://www.youtube.com/shorts/8J3QYglBbig" target="_blank" rel="noopener"><img src="assets/video/8J3QYglBbig.webp" width="360" height="640" loading="lazy" alt="Watch: Peeling rainbow dots, one pop at a time" /></a></li>
+            </ul>
+            <a class="channel-link" href="https://www.youtube.com/@scrapepoprepeat" target="_blank" rel="noopener">Open Scrape Pop Repeat on YouTube</a>
+          </section>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section class="section" id="next">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>In progress</h2>
+          <p>None of these is released yet. I'll link each one here when it is.</p>
+        </header>
+        <ul class="next">
+          <li>
+            <img src="assets/work/parkbrake.webp" width="602" height="687" loading="lazy" alt="ParkBrake window listing five checks on a PC, one of them flagged: memory running below its rated speed" />
+            <div>
+              <p class="status">First version built, being tested</p>
+              <h3>ParkBrake</h3>
+              <p>
+                A small Windows app that finds out if your PC has been running with the parking brake on:
+                a fast monitor left at 60 Hz, memory below its rated speed, sound stuck in mono.
+                It fixes what Windows allows and shows the steps for the rest.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <p class="status">Early build</p>
+              <h3>A walkable 3D headquarters for AI agents</h3>
+              <p>
+                A 3D office you walk around to see what each AI agent is working on and give it new
+                instructions, by typing or by voice. It is meant to work on Windows and Mac, with
+                Notchkin as an add-on.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <p class="status">Planned</p>
+              <h3>Notchkin for Mac</h3>
+              <p>
+                Notchkin is written in a Windows-only language, so a Mac version means building it again.
+                Everything I make from here on is meant to run on both.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-about" id="about">
+      <div class="wrap about">
+        <div class="about-intro">
+          <img class="portrait" src="assets/ali-profile.png" width="400" height="400" loading="lazy" alt="Ali Abbas" />
+          <h2>About</h2>
+          <p>
+            I'm studying software engineering at Henry Ford College and expect to finish in spring 2027.
+            I've shipped an app alone, led a team, and tested software inside vehicles. Directing AI
+            agents is a skill I've built on top of that: I decide what gets made, hold it to a standard,
+            and put my name on the result.
+          </p>
+          <p>I speak English and Arabic.</p>
+          <p class="links"><a href="assets/ali-abbas-resume.pdf" target="_blank" rel="noopener">Open my resume (PDF)</a></p>
+        </div>
+
+        <div class="about-facts">
+          <h3>Experience</h3>
+          <dl class="history">
+            <div>
+              <dt>Sales and Marketing Specialist, Web Developer <span>Michigan Auto Financial, June 2026 to now</span></dt>
+              <dd>I maintain the dealership's website and run its advertising on Facebook, Instagram and Google.</dd>
+            </div>
+            <div>
+              <dt>Software Engineer <span>MAIven X, January 2025 to January 2026</span></dt>
+              <dd>I designed, built and released Yumie for iPhone and Android as the only developer.</dd>
+            </div>
+            <div>
+              <dt>Radio Infotainment Tester <span>Kett Engineering, June to October 2024</span></dt>
+              <dd>I wrote test plans for infotainment software across several vehicles and fixed problems during live tests.</dd>
+            </div>
+          </dl>
+
+          <h3>Skills</h3>
+          <dl class="skills">
+            <div><dt>Languages</dt><dd>JavaScript, HTML, CSS, SQL, PHP, Dart</dd></div>
+            <div><dt>Tools</dt><dd>Flutter, Firebase, Docker, Git, GitLab, REST APIs</dd></div>
+            <div><dt>AI development</dt><dd>Directing AI coding agents (Claude Code) from feature spec through testing and release</dd></div>
+            <div><dt>Practice</dt><dd>Agile product ownership, test planning, debugging, interface design</dd></div>
+          </dl>
+
+          <h3>Education and certificates</h3>
+          <ul class="plain">
+            <li>A.S. in Software Engineering, Henry Ford College, expected spring 2027</li>
+            <li>Google Project Management, Coursera</li>
+            <li>JavaScript and SQL, Codecademy</li>
+            <li>HTML, University of Michigan on Coursera</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="wrap contact">
+        <div>
+          <h2>Contact</h2>
+          <p>
+            I'm open to software internships and jobs. Write to me here or by email.
+          </p>
+          <ul class="contact-links">
+            <li><a href="mailto:loushi.abbas@gmail.com">loushi.abbas@gmail.com</a></li>
+            <li><a href="https://github.com/LOUSHIABBAS" target="_blank" rel="noopener">GitHub: LOUSHIABBAS</a></li>
+            <li><a href="https://linkedin.com/in/ali-abbas05/" target="_blank" rel="noopener">LinkedIn: ali-abbas05</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="contact-form" action="https://formspree.io/f/mdabllaq" method="POST">
+          <input type="hidden" name="_subject" value="New portfolio message" />
+          <p class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </p>
+          <p class="field">
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </p>
+          <p class="field">
+            <label for="topic">What is it about?</label>
+            <select id="topic" name="topic">
+              <option>A job or internship</option>
+              <option>Something else</option>
+            </select>
+          </p>
+          <p class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </p>
+          <button class="door door-solid" type="submit">Send message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer">
-    <p>Designed and built by <strong>Ali Abbas</strong> - <span id="footer-year"></span></p>
+    <div class="wrap">
+      <p>Ali Abbas, <span id="year">2026</span>. This page was designed and built with Claude Code, under my direction.</p>
+    </div>
   </footer>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5" defer></script>
 </body>
 </html>
